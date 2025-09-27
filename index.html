@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>فرم ثبت دانش‌آموز</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>ثبت دانش‌آموز جدید</h1>
+
+        <form class="studentForm">
+            <input type="text" name="fullName" placeholder="نام کامل" required />
+            <input type="number" name="age" placeholder="سن" min="1" required />
+            <input type="text" name="fatherName" placeholder="نام پدر" required />
+            <button type="submit">ثبت</button>
+        </form>
+
+        <input type="text" class="searchBox" placeholder="جستجو بر اساس نام..." />
+
+        <div class="cardsContainer"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

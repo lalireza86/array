@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Tahoma", sans-serif;
+    background-color: #f0f4f8;
+    direction: rtl;
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.studentForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.studentForm input, .searchBox {
+    padding: 10px;
+    font-size: 16px;
+    border: 1.8px solid #ddd;
+    border-radius: 5px;
+    transition: border-color 0.3s;
+}
+
+.studentForm input:focus, .searchBox:focus {
+    border-color: #3a86ff;
+    outline: none;
+}
+
+.studentForm button {
+    background-color: #3a86ff;
+    border: none;
+    color: white;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.studentForm button:hover {
+    background-color: #265bb5;
+}
+
+.searchBox {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.cardsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.box {
+    background-color: #e8f0fe;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+    font-size: 16px;
+}
+
+.box div {
+    margin: 5px 0;
+}
+
+.cardsContainer:empty::before {
+    content: "چیزی یافت نشد";
+    text-align: center;
+    color: #888;
+    font-style: italic;
+}
